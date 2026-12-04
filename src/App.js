@@ -8,7 +8,7 @@ function App() {
     <div className="App">
       <h1>Counter: {counter}</h1>
       <button onClick={() => setCounter(counter + 1)}>
-        Increment Button
+        Increment
       </button>
       <button onClick={() => setCounter(counter - 1)}>
         Decrement Button
